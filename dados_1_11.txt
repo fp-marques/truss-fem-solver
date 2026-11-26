@@ -1,0 +1,40 @@
+*MATERIAL
+# Nome                E [Pa]
+carvalho_europeu      12.95e9
+
+*SECCAO
+# Área [m^2]  (secção retangular a x b = 10 mm x 14 mm)
+1.4e-4
+
+*NOS
+# Nó     x [m]     y [m]
+1       -1.2       1.5
+2        0.0       1.5
+3        1.2       1.5      
+4        0.0       0.0      #origem do referencial
+5        1.2       0.0
+
+*ELEMENTOS
+# Barra  nó_i  nó_j
+1        1     2
+2        2     3
+3        1     4
+4        2     4
+5        2     5
+6        3     4
+7        3     5
+8        4     5
+
+*APOIOS
+# Nó   ux_fixo  uy_fixo   (0=livre, 1=fixo)
+1      1        1
+4      1        1
+
+*FORCAS
+# Nó     Fx [N]       Fy [N]
+2        0.0         -3000.0              
+5       -1000.0      -1732.0508           #(-Pcos60, -Psin60)
+
+*ALVO
+# Nó   direção (x/y)   deslocamento [m]
+3      y               -0.002             #D desce 2 mm
