@@ -1,4 +1,4 @@
 __pycache__/
 *.pyc
-resultados.txt
-deformada_parte*.png
+/resultados.txt
+/deformada_parte*.png
